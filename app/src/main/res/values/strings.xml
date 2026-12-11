@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Lira Smart</string>
+    <string name="media_notification_channel">Reprodução de música</string>
+    <string name="media_notification_description">Controles da música em reprodução</string>
+</resources>
